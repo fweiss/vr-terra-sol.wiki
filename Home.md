@@ -9,4 +9,19 @@ universe
 - an abstract mesh that contains everything
 - used for scaling WRT to cameras and renderer
 
+lights
+- sunlight: directional shining towards -x axis
+- ambient two hemispheres to make dark earth visible
+
+cameras
+- orbit camera for positioning above certain point on earth
+- surface cam for viewing sun motion from certain point on earth via different attitudes
+- space camera TBD view earth and sun form space
+
+conventional xyz coordinates
+- ecliptic on xz plane
+- earth axis roughly on y axis
+
+
+
 
