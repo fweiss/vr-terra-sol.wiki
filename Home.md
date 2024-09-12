@@ -14,8 +14,8 @@ lights
 - ambient two hemispheres to make dark earth visible
 
 cameras
-- orbit camera for positioning above certain point on earth
-- surface cam for viewing sun motion from certain point on earth via different attitudes
+- orbit camera can be positioned above any point on earth
+- surface camera for viewing sun motion from certain point on earth via different attitudes
 - space camera TBD view earth and sun form space
 
 conventional xyz coordinates
