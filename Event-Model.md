@@ -9,6 +9,7 @@ OUTBOUND
 model.onMeridianTimeObservable
 - controls.setMeridianTime
 - bodies.setEarth, cameras.trackOrbitCamera
+  - setPosition
 > trackOrbitCamera outputs events
 
 cameras.trackOrbitCamera
@@ -16,6 +17,9 @@ INBOUND
 - cameras.orbitCamera.setPosition
 OUTBOUND
 - cameras.orbitCamera.onViewMatrixChangedObservable
+  - updateCameraPosition
+    - onCameraChangeObservable
+    - onHoverChangeObservable
 
 
 
